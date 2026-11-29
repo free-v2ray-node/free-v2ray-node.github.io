@@ -354,27 +354,23 @@ iptables -A INPUT -p tcp --dport 443 -j DROP
 <div class="clearfix"></div>
 <div class="col-md-12 mt-5">
         <p>上一个：<a href="/free-nodes/shadowrocket-node-2026-11-19.htm">FreeV2rayNode节点订阅每天更新23M/S免费节点订阅链接地址</a></p>
+        <p>下一个：<a href="/free-nodes/free-v2ray-subscribe-2026-11-21.htm">FreeV2rayNode节点订阅每天更新18.8M/S免费节点订阅链接地址</a></p>
     </div>
 <h4>FAQ</h4>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess 使用 TLS+WebSocket 的好处是什么？</h5></div>
-    <div class="panel-body">
-        TLS+WebSocket 可伪装成正常 HTTPS 流量，增强抗封锁能力和隐蔽性。结合域名伪装和策略组使用，可在高封锁网络环境下保持安全、稳定和高速的网络访问体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>PassWall2 如何自动切换最佳节点？</h5></div>
-    <div class="panel-body">
-        通过延迟测速和策略组设置，PassWall2 可自动选择延迟最低的节点处理流量。用户无需手动切换节点，保证网页、视频和游戏流量的速度和稳定性，提高整体网络体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>如何合理设置 Clash 的 proxy-group 实现自动切换？</h5></div>
-    <div class="panel-body">
-        创建包含多个节点的策略组（如 `url-test` 或 `fallback`），设置合适的检测 URL 与检测频率，启用延迟优先或可用性优先策略。这样客户端会自动选择延迟最低或可用节点，提升稳定性。<hr />    </div>
-</div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>VMess 的 TLS 选项何时使用最合适？</h5></div>
     <div class="panel-body">
         TLS 可提供加密和伪装，适合在高封锁或不稳定网络环境使用。结合域名伪装和证书，可让流量看起来像普通 HTTPS 请求，提升抗封锁能力和隐蔽性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Surfboard 的配置文件可以手动编辑吗？</h5></div>
+    <div class="panel-body">
+        Surfboard 的配置文件是基于 YAML 格式的文本文件，可以手动编辑。通过修改策略、节点组或规则部分，用户可自由定制代理逻辑，也可通过导入订阅实现自动更新。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VMess 使用 TLS+WebSocket 的好处是什么？</h5></div>
+    <div class="panel-body">
+        TLS+WebSocket 可伪装成正常 HTTPS 流量，增强抗封锁能力和隐蔽性。结合域名伪装和策略组使用，可在高封锁网络环境下保持安全、稳定和高速的网络访问体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Nekoray 节点订阅自动更新如何配置？</h5></div>
@@ -392,19 +388,24 @@ iptables -A INPUT -p tcp --dport 443 -j DROP
         QuantumultX 支持 JavaScript 脚本，可用于请求重写、数据修改、自动签到、广告拦截等功能。用户可通过脚本中心导入开源脚本，极大增强应用的灵活性与自动化能力。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Surfboard 的配置文件可以手动编辑吗？</h5></div>
+    <div class="panel-heading"><h5>Trojan 如何实现伪装？</h5></div>
     <div class="panel-body">
-        Surfboard 的配置文件是基于 YAML 格式的文本文件，可以手动编辑。通过修改策略、节点组或规则部分，用户可自由定制代理逻辑，也可通过导入订阅实现自动更新。<hr />    </div>
+        Trojan 使用 TLS 协议模拟正常的 HTTPS 流量，防火墙难以区分其与普通网站访问的区别。通过伪装域名、SNI 和证书匹配机制，它能在保障安全的同时隐藏真实代理流量。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>如何合理设置 Clash 的 proxy-group 实现自动切换？</h5></div>
+    <div class="panel-body">
+        创建包含多个节点的策略组（如 `url-test` 或 `fallback`），设置合适的检测 URL 与检测频率，启用延迟优先或可用性优先策略。这样客户端会自动选择延迟最低或可用节点，提升稳定性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>PassWall2 如何自动切换最佳节点？</h5></div>
+    <div class="panel-body">
+        通过延迟测速和策略组设置，PassWall2 可自动选择延迟最低的节点处理流量。用户无需手动切换节点，保证网页、视频和游戏流量的速度和稳定性，提高整体网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Hysteria2 的 QUIC 协议如何降低延迟？</h5></div>
     <div class="panel-body">
-        QUIC 协议基于 UDP，多路复用和拥塞控制优化，可减少握手延迟和包重传次数。Hysteria2 利用 QUIC 的特性，使高延迟或丢包网络下依然保持低延迟和高稳定性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Trojan 如何实现伪装？</h5></div>
-    <div class="panel-body">
-        Trojan 使用 TLS 协议模拟正常的 HTTPS 流量，防火墙难以区分其与普通网站访问的区别。通过伪装域名、SNI 和证书匹配机制，它能在保障安全的同时隐藏真实代理流量。    </div>
+        QUIC 协议基于 UDP，多路复用和拥塞控制优化，可减少握手延迟和包重传次数。Hysteria2 利用 QUIC 的特性，使高延迟或丢包网络下依然保持低延迟和高稳定性。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -452,16 +453,16 @@ iptables -A INPUT -p tcp --dport 443 -j DROP
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-15.htm" title="FreeV2rayNode节点订阅每天更新20.6M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新20.6M/S免费节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-10-free-node-subscribe.htm" title="FreeV2rayNode节点订阅每天更新20.4M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新20.4M/S免费节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-14-free-clash.htm" title="FreeV2rayNode节点订阅每天更新22.1M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新22.1M/S免费节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-2-clash-v2ray-ss-ssr.htm" title="FreeV2rayNode节点订阅每天更新21.6M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新21.6M/S免费节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-20-clash-v2ray-ss-ssr.htm" title="FreeV2rayNode节点订阅每天更新22.9M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新22.9M/S免费节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-14-free-clash.htm" title="FreeV2rayNode节点订阅每天更新21.6M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新21.6M/S免费节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-26-clash-node-daily-updates.htm" title="FreeV2rayNode节点订阅每天更新19M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新19M/S免费节点订阅链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-13.htm" title="FreeV2rayNode节点订阅每天更新18.8M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新18.8M/S免费节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-26-clash-v2ray-ss-ssr.htm" title="FreeV2rayNode节点订阅每天更新22.6M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新22.6M/S免费节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-28-free-node-subscribe.htm" title="FreeV2rayNode节点订阅每天更新19.4M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新19.4M/S免费节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-12-clash-node-daily-updates.htm" title="FreeV2rayNode节点订阅每天更新22.7M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新22.7M/S免费节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-11-11.htm" title="FreeV2rayNode节点订阅每天更新18.8M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新18.8M/S免费节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-10-15.htm" title="FreeV2rayNode节点订阅每天更新18.2M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新18.2M/S免费节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-11-1.htm" title="FreeV2rayNode节点订阅每天更新22.7M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新22.7M/S免费节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-2-clash-v2ray-ss-ssr.htm" title="FreeV2rayNode节点订阅每天更新21.6M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新21.6M/S免费节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-29.htm" title="FreeV2rayNode节点订阅每天更新21.8M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新21.8M/S免费节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-6-free-ssr-subscribe.htm" title="FreeV2rayNode节点订阅每天更新20.1M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新20.1M/S免费节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-22-free-v2ray.htm" title="FreeV2rayNode节点订阅每天更新18.2M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新18.2M/S免费节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-v2ray-subscribe-2026-10-17.htm" title="FreeV2rayNode节点订阅每天更新18.7M/S免费节点订阅链接地址">FreeV2rayNode节点订阅每天更新18.7M/S免费节点订阅链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -473,7 +474,7 @@ iptables -A INPUT -p tcp --dport 443 -j DROP
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">20</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">27</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
